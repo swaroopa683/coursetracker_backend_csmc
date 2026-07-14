@@ -2,7 +2,7 @@ const mongoose = require("mongoose");
 
 const connectDB = async () => {
     try {
-        await mongoose.connect("mongosh "mongodb+srv://cluster0.njl4unz.mongodb.net/" --apiVersion 1 --username swaroopapachipala38_db_user --password 2tvm24c6gk66BcNf");
+        await mongoose.connect("mongodb+srv://swaroopapachipala38_db_user:2tvm24c6gk66BcNf@cluster0.njl4unz.mongodb.net/");
 
         console.log("Database Connected Successfully");
     } catch (error) {
